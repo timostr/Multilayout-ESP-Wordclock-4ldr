@@ -82,7 +82,7 @@
 		"grunt-contrib-jshint": "^3.2.0",
 		"grunt-eslint": "^24.3.0",
 		"grunt-htmllint": "^0.3.0",
-		"grunt-stylelint": "^0.20.1",
+		"grunt-stylelint": "^0.21.0",
 		"grunt-terser": "^2.0.0",
 		"grunt-version": "^3.0.1",
 		"stylelint-config-standard": "^37.0.0",
